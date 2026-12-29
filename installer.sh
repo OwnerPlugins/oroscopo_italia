@@ -1,7 +1,7 @@
 #!/bin/bash
 
-version='1.0'
-changelog='\nInit Plugin'
+version='1.1'
+changelog='Fixed flickering on OpenPLi: opaque backgrounds already in the right size'
 
 TMPPATH=/tmp/oroscopo_radioitalia-install
 FILEPATH=/tmp/oroscopo_radioitalia-main.tar.gz

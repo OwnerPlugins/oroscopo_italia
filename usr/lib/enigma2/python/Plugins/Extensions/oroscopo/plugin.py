@@ -115,7 +115,7 @@ class oroscopoMain(Screen):
     if isWQHD() or isFHD():
         skin = """
                 <screen name="oroscopoMain" position="center,center" size="1920,1080" backgroundColor="transparent" flags="wfNoBorder">
-                    <ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/oroscopo/backg.png" position="0,0" zPosition="-2" size="1920,1080" scale="fill" alphatest="blend" />
+                    <ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/oroscopo/backg.png" position="0,0" zPosition="-2" size="1920,1080" scale="fill" alphatest="off" />
                     <eLabel backgroundColor="red" cornerRadius="3" position="34,1064" size="296,6" zPosition="11" />
                     <eLabel backgroundColor="green" cornerRadius="3" position="342,1064" size="300,6" zPosition="11" />
                     <!--
@@ -138,7 +138,7 @@ class oroscopoMain(Screen):
     elif isHD():
         skin = """
             <screen name="oroscopoMain" position="center,center" size="1280,720" backgroundColor="transparent" flags="wfNoBorder">
-                <ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/oroscopo/backg.png" position="0,0" zPosition="-2" size="1280,720" scale="fill" alphatest="blend" />
+                <ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/oroscopo/backg_1280x720.png" position="0,0" zPosition="-2" size="1280,720" scale="fill" alphatest="off" />
                 <eLabel backgroundColor="red" cornerRadius="3" position="22,709" size="197,4" zPosition="11" />
                 <eLabel backgroundColor="green" cornerRadius="3" position="228,709" size="200,4" zPosition="11" />
                 <!--
@@ -282,7 +282,7 @@ class oroscopoSelectsign(Screen):
     if isWQHD() or isFHD():
         skin = """
                 <screen name="oroscopoSelectsign" position="center,center" size="1920,1080" backgroundColor="transparent" flags="wfNoBorder">
-                    <ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/oroscopo/backg.png" position="0,0" zPosition="-2" size="1920,1080" scale="fill" alphatest="blend" />
+                    <ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/oroscopo/backg.png" position="0,0" zPosition="-2" size="1920,1080" scale="fill" alphatest="off" />
                     <eLabel backgroundColor="red" cornerRadius="3" position="34,1064" size="296,6" zPosition="11" />
                     <eLabel backgroundColor="green" cornerRadius="3" position="342,1064" size="300,6" zPosition="11" />
                     <!--
@@ -313,7 +313,7 @@ class oroscopoSelectsign(Screen):
         skin = """
 
             <screen name="oroscopoSelectsign" position="center,center" size="1280,720" backgroundColor="transparent" flags="wfNoBorder">
-                <ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/oroscopo/backg.png" position="0,0" zPosition="-2" size="1280,720" scale="fill" alphatest="blend" />
+                <ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/oroscopo/backg_1280x720.png" position="0,0" zPosition="-2" size="1280,720" scale="fill" alphatest="off" />
                 <eLabel backgroundColor="red" cornerRadius="3" position="22,709" size="197,4" zPosition="11" />
                 <eLabel backgroundColor="green" cornerRadius="3" position="228,709" size="200,4" zPosition="11" />
                 <!--
